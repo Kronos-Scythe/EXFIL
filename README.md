@@ -37,6 +37,15 @@ Nobody has to host a server. Everyone runs their own copy.
 4. **Friend:** open the **Party** tab, type a name, paste the code, press **Join**.
 5. Both names turn up in the Party tab. From then on the party reconnects by itself whenever you both have Exfil open.
 
+### Friend list
+
+1. While you're in a party together, press **Add friend** on their card. They press **Accept**. You both need this version or newer.
+2. From then on the Party tab shows when they're online. Press **Invite** and they get a question on their screen, or press **Ask to join** when they're in a party. No code needed.
+3. **Friends can join my party without asking** lets them in by themselves, handy while you're in a raid. It's off until you turn it on. Everyone in the party then sees their progress and the other way round.
+4. **Show friends when I'm online** hides you when you turn it off. You then can't see them either.
+
+### Playing together
+
 Tasks you share say **You and (friend) both have this**, come first on each map, and have a green ring on the map. The **Shared** button above the list shows only those. Open a task to see how far each of you is.
 
 Someone missing? First check that everyone has the same version, code and mode. Then press **Reconnect** in the Party tab on the PC that sees nobody. If a network blocks two of you from connecting, a friend who can reach both passes your info along.
@@ -57,6 +66,7 @@ Hamachi and ZeroTier networks are used the same way. **Turn off** in the Party t
 
 - Exfil reads quest messages from Tarkov's text logs, only if you turn that on. It never touches the running game, its memory, network traffic or your screen.
 - Party members get your name, mode, level, faction, task progress and whether you're online, in game or away, encrypted with the party code. You connect directly, so they can also see your IP address, and your VPN address if you use Radmin VPN, Hamachi or ZeroTier. On such a network Exfil listens on the VPN adapter while you're in a party. Others on that network can tell that Exfil is running, but can't read anything without the party code. Only share the code with people you trust.
+- People on your friend list see your name, mode, level, how big your party is and whether you're online, in game or away, also when you're not in a party. Your PCs connect directly for that, encrypted with a key only the two of you have. Exporting your progress leaves out your friend list and party code.
 - Task, map and hideout data: tarkov.dev. Guides and photos: Escape from Tarkov Wiki contributors. Not affiliated with Battlestate Games.
 
 Exfil has its own window. Inside it uses WebView2, Microsoft's browser component that comes with Windows 11, so you'll see "Microsoft Edge WebView2" in Task Manager while Exfil is open. Your progress is saved in `%APPDATA%\Exfil\progress.json`. That file also holds your party code, so use Settings, Export progress if you want a copy to share.
