@@ -19,6 +19,10 @@ Exfil uses port 17178 on your own PC. If another program needs that port, open *
 
 If Exfil.cfg is missing, Exfil makes a new one when it starts.
 
+## Bosses
+
+Pick a map to see its bosses in the raid plan: the chance per raid in your mode, where they appear, how many guards they have, and which of your tasks needs them. For the Goons it also shows the map where players last reported them. The numbers come from tarkov.dev, and Battlestate can change them for events. Click **Bosses** to fold the list away. The little faces are drawn for Exfil.
+
 ## Keys and hideout
 
 - **Keys:** tick the keys you own. The list shows what your active tasks need, what later tasks need, and which of your keys no unfinished task needs. The raid plan has the same checkboxes.
