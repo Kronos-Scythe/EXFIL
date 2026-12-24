@@ -19,6 +19,12 @@ Exfil uses port 17178 on your own PC. If another program needs that port, open *
 
 If Exfil.cfg is missing, Exfil makes a new one when it starts.
 
+## Loot
+
+The **Loot** tab ranks the best loot places on each map and marks them on the map. Click a place to zoom in and see what can spawn there and which locked doors are close by. The colored buttons above the map show or hide valuable items, safes, weapons, tech, medical loot, hidden stashes and the rest. Hover over a dot to see what it is.
+
+Loot is random, so a spot can be empty. Positions and prices come from tarkov.dev. The ranking is Exfil's own: it adds up the item prices, plus an estimate for each type of container, where good loot lies close together.
+
 ## Bosses
 
 Pick a map to see its bosses in the raid plan: the chance per raid in your mode, where they appear, how many guards they have, and which of your tasks needs them. For the Goons it also shows the map where players last reported them. The numbers come from tarkov.dev, and Battlestate can change them for events. Click **Bosses** to fold the list away. The little faces are drawn for Exfil.
