@@ -21,9 +21,21 @@ If Exfil.cfg is missing, Exfil makes a new one when it starts.
 
 ## Loot
 
-The **Loot** tab ranks the best loot places on each map and marks them on the map. Click a place to zoom in and see what can spawn there and which locked doors are close by. The colored buttons above the map show or hide valuable items, safes, weapons, tech, medical loot, hidden stashes and the rest. Hover over a dot to see what it is.
+The **Loot** tab ranks the best loot places on each map and marks them on the map. Click a place to zoom in and see what can spawn there and which key rooms are there. The colored buttons above the map show or hide valuable items, safes, weapons, tech, medical loot, hidden stashes and the rest. Hover over a dot to see what it is.
+
+For loot runs without keys, choose **No key rooms**: locked rooms leave both the ranking and the map. **Rooms I have keys for** keeps the ones you can open, and you can tick your keys right there. The data doesn't say which loot is behind a door, so Exfil goes by how close it is to a locked door, and a few spots can be wrong.
 
 Loot is random, so a spot can be empty. Positions and prices come from tarkov.dev. The ranking is Exfil's own: it adds up the item prices, plus an estimate for each type of container, where good loot lies close together.
+
+## Items
+
+Type an item in the **Items** tab to see whether to keep it or sell it. Exfil checks your unfinished tasks, your hideout and your keys, shows how many you still need, and compares the flea market with the traders. It also lists the crafts and barters the item is part of. Without a search, the list shows what to look out for in your next raids.
+
+Prices come from tarkov.dev. The flea market price is the average of the last 24 hours, minus an estimated fee without hideout or skill discounts. Exfil can't see your stash, so type in how many you have.
+
+## Ammo
+
+The **Ammo** tab shows every round as a tier list or a table. **Against armor** ranks by penetration, **Against no armor** by damage. Choose a caliber, or show only what traders sell up to a level. The table also shows the chance to go through armor classes 3 to 6 and where you can get the round. The numbers come from tarkov.dev; the tiers and chances are Exfil's own estimates.
 
 ## Bosses
 
@@ -34,7 +46,7 @@ Pick a map to see its bosses in the raid plan: the chance per raid in your mode,
 - **Keys:** tick the keys you own. The list shows what your active tasks need, what later tasks need, and which of your keys no unfinished task needs. The raid plan has the same checkboxes.
 - **Hideout:** click a level number to match your hideout in game. The list on the right adds up the items you still need. Type in what you have, and press **Mark level built** when you upgrade.
 - **Game edition:** choose yours at the top of the Hideout tab. Left Behind starts with stash level 2, Prepare for Escape with 3, Edge of Darkness and The Unheard with 4. The Unheard also has the Cultist Circle.
-- **Levels from screenshots:** turn on **Read station levels from my Tarkov screenshots**. In game, open a station in your hideout and press Tarkov's own screenshot key. Exfil reads the picture on your PC and shows the level it found. Check it, then press **Update**. You can also paste a picture with Ctrl+V or choose a file. It works with the game in English. Exfil never captures the screen itself. I found no official Battlestate rule about reading screenshots, so it stays off until you turn it on.
+- **Levels from screenshots:** turn on **Read station levels from my Tarkov screenshots**. In game, open a station in your hideout and press Tarkov's own screenshot key. Exfil reads the picture on your PC and shows the level it found. Check it, then press **Update**. You can also paste a picture with Ctrl+V or choose a file. It works with the game in English. Exfil never captures the screen itself. It stays off until you turn it on.
 - Tarkov's logs don't contain your stash items, so you fill those in yourself.
 
 ## Play with friends
